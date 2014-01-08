@@ -10,6 +10,10 @@ requirements
 setup
 -----
 
+::
+  git clone https://github.com/cross-solution/CrossApplicantManager
+
+
 
 configuration
 -------------
